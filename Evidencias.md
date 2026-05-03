@@ -1,6 +1,4 @@
-# Evidencias de Testes
-
-## CT03 - Campo obrigatorio
+# CT03 - Campo obrigatorio
 
 Requisicao enviada sem o campo obrigatorio "cliente".
 
