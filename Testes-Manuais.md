@@ -9,7 +9,9 @@ Validar o cálculo de orçamento arquitetônico garantindo que as regras de neg�
 • Fluxo principal (happy path)
 • Validação de entrada
 • Regras de negócio
-• Valores limite
+• Testes de valores limite
+
+---
 
 ## Casos Executados
 
@@ -17,15 +19,23 @@ Validar o cálculo de orçamento arquitetônico garantindo que as regras de neg�
 
 Cenario
 
-• Calculo com m2 e adicionais
+• Calculo com m2 e adicionais (renders, moveis modulados e paginacao de pisos)
 
 Resultado esperado
 
-• Valor final calculado corretamente
+• Valor final = 10500
+
+Resultado obtido
+
+• Valor final = 10500
 
 Status
 
 • Aprovado
+
+Evidencia
+
+• Ver pagina: Evidencias
 
 ---
 
@@ -37,11 +47,19 @@ Cenario
 
 Resultado esperado
 
-• Valor final igual ao valor base
+• Valor final = 5000
+
+Resultado obtido
+
+• Valor final = 5000
 
 Status
 
-• Pendente
+• Aprovado
+
+Evidencia
+
+• Ver pagina: Evidencias
 
 ---
 
@@ -49,15 +67,23 @@ Status
 
 Cenario
 
-• Envio sem campo obrigatorio "cliente"
+• Envio de requisicao sem o campo obrigatorio "cliente"
 
 Resultado esperado
 
-• Erro 400
+• Retorno de erro 400
+
+Resultado obtido
+
+• Status: 400 Bad Request
 
 Status
 
 • Aprovado
+
+Evidencia
+
+• Ver pagina: Evidencias
 
 ---
 
@@ -65,15 +91,23 @@ Status
 
 Cenario
 
-• Calculo com apenas render
+• Calculo com apenas render como adicional
 
 Resultado esperado
 
-• Valor final = base + render
+• Valor final = 5400
+
+Resultado obtido
+
+• Valor final = 5400
 
 Status
 
-• Pendente
+• Aprovado
+
+Evidencia
+
+• Ver pagina: Evidencias
 
 ---
 
@@ -81,15 +115,23 @@ Status
 
 Cenario
 
-• Calculo com apenas moveisModulados
+• Calculo com apenas moveis modulados como adicional
 
 Resultado esperado
 
-• Valor final = base + moveisModulados
+• Valor final = 8000
+
+Resultado obtido
+
+• Valor final = 8000
 
 Status
 
-• Pendente
+• Aprovado
+
+Evidencia
+
+• Ver pagina: Evidencias
 
 ---
 
@@ -97,15 +139,23 @@ Status
 
 Cenario
 
-• Calculo com apenas paginacaoPisos
+• Calculo com apenas paginacao de pisos como adicional
 
 Resultado esperado
 
-• Valor final = base + paginacaoPisos
+• Valor final = 5300
+
+Resultado obtido
+
+• Valor final = 5300
 
 Status
 
-• Pendente
+• Aprovado
+
+Evidencia
+
+• Ver pagina: Evidencias
 
 ---
 
@@ -113,12 +163,20 @@ Status
 
 Cenario
 
-• Todos adicionais com valor 0
+• Todos os adicionais com valor 0
 
 Resultado esperado
 
-• Apenas valor base considerado
+• Apenas valor base considerado (5000)
+
+Resultado obtido
+
+• Valor final = 5000
 
 Status
 
-• Pendente
+• Aprovado
+
+Evidencia
+
+• Ver pagina: Evidencias
