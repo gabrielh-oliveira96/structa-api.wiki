@@ -9,7 +9,7 @@ Documentação dos testes realizados na API de cálculo de orçamento arquitetô
 - Evidências de Testes
 
 ## Objetivo
-Garantir que as regras de negócio da API estejam sendo aplicadas corretamente.
+Garantir que os cálculos de orçamento arquitetônico sejam realizados corretamente conforme as regras de negocio definidas.
 
 ## Como navegar
 
