@@ -12,6 +12,14 @@ Resultado obtido:
 
 ## CT02 - Calculo sem adicionais
 
+Requisicao sem adicionais (todos valores zerados).
+
+![CT02 - Calculo sem adicionais](https://github.com/user-attachments/assets/8bb6ae32-3966-4758-8d63-eae397ef8f38)
+
+Resultado obtido:
+- Status: 200 OK
+- valorFinal: 5000
+
 Pendente
 
 ---
