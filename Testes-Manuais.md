@@ -2,7 +2,7 @@
 
 ## Objetivo
 
-Validar o cálculo de orçamento arquitetônico garantindo que todas as regras de negócio sejam aplicadas corretamente.
+Validar o cálculo de orçamento arquitetônico garantindo que as regras de negócio sejam aplicadas corretamente.
 
 ## Estratégia de Teste
 
@@ -13,29 +13,112 @@ Validar o cálculo de orçamento arquitetônico garantindo que todas as regras d
 
 ## Casos Executados
 
-### CT03 - Validação de campo obrigatório
+### CT01 - Calculo completo
 
-Cenário
+Cenario
 
-• Envio de requisição sem o campo obrigatório "cliente"
-
-Entrada
-
-• JSON sem o campo "cliente"
+• Calculo com m2 e adicionais
 
 Resultado esperado
 
-• Retorno de erro 400 indicando campo obrigatório
-
-Resultado obtido
-
-• Status: 400 Bad Request
-• Mensagem: "cliente" required
+• Valor final calculado corretamente
 
 Status
 
 • Aprovado
 
-Evidência
+---
 
-• Ver página: Evidências
+### CT02 - Calculo sem adicionais
+
+Cenario
+
+• Calculo apenas com valor base (sem adicionais)
+
+Resultado esperado
+
+• Valor final igual ao valor base
+
+Status
+
+• Pendente
+
+---
+
+### CT03 - Campo obrigatorio ausente
+
+Cenario
+
+• Envio sem campo obrigatorio "cliente"
+
+Resultado esperado
+
+• Erro 400
+
+Status
+
+• Aprovado
+
+---
+
+### CT04 - Calculo apenas com render
+
+Cenario
+
+• Calculo com apenas render
+
+Resultado esperado
+
+• Valor final = base + render
+
+Status
+
+• Pendente
+
+---
+
+### CT05 - Calculo apenas com moveis modulados
+
+Cenario
+
+• Calculo com apenas moveisModulados
+
+Resultado esperado
+
+• Valor final = base + moveisModulados
+
+Status
+
+• Pendente
+
+---
+
+### CT06 - Calculo apenas com paginacao de pisos
+
+Cenario
+
+• Calculo com apenas paginacaoPisos
+
+Resultado esperado
+
+• Valor final = base + paginacaoPisos
+
+Status
+
+• Pendente
+
+---
+
+### CT07 - Valores zerados
+
+Cenario
+
+• Todos adicionais com valor 0
+
+Resultado esperado
+
+• Apenas valor base considerado
+
+Status
+
+• Pendente
