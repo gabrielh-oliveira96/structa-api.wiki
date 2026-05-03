@@ -1,13 +1,12 @@
 ## CT01 - Calculo completo
 
-Requisicao com todos os campos preenchidos.
+Requisicao com todos os campos obrigatorios e adicionais preenchidos.
 
-![CT01](link-da-imagem)
+![CT01 - Calculo completo](<img width="1283" height="875" alt="image" src="https://github.com/user-attachments/assets/4d3ac883-bc5d-40ae-9a6a-a0c79077d797" />)
 
 Resultado obtido:
-
-• Status: 200 OK
-• valorFinal: 10500
+- Status: 200 OK
+- valorFinal: 10500
 
 ---
 
