@@ -36,24 +36,48 @@ Resultado obtido:
 
 ---
 
-## CT04 - Apenas render
+## CT04 - Calculo apenas com render
 
-Pendente
+Requisicao com apenas render como adicional.
+
+![CT04 - Apenas render](https://github.com/user-attachments/assets/e2d1e08e-46e7-4937-af31-b6e984a82f9f)
+
+Resultado obtido:
+- Status: 200 OK
+- valorFinal: 5400
 
 ---
 
-## CT05 - Apenas moveis modulados
+## CT05 - Calculo apenas com moveis modulados
 
-Pendente
+Requisicao com apenas moveis modulados como adicional.
+
+![CT05 - Apenas moveis](https://github.com/user-attachments/assets/de846abf-74c7-4595-937f-ed8e766ecb88)
+
+Resultado obtido:
+- Status: 200 OK
+- valorFinal: 8000
 
 ---
 
-## CT06 - Apenas paginacao de pisos
+## CT06 - Calculo apenas com paginacao de pisos
 
-Pendente
+Requisicao com apenas paginacao de pisos como adicional.
+
+![CT06 - Apenas paginacao](https://github.com/user-attachments/assets/13ba551c-d52c-4fd2-b6c8-0b5196ad083f)
+
+Resultado obtido:
+- Status: 200 OK
+- valorFinal: 5300
 
 ---
 
 ## CT07 - Valores zerados
 
-Pendente
+Requisicao com todos os adicionais zerados.
+
+![CT07 - Valores zerados](https://github.com/user-attachments/assets/9b624f10-68c2-4697-81fd-9e942a10336a)
+
+Resultado obtido:
+- Status: 200 OK
+- valorFinal: 5000
