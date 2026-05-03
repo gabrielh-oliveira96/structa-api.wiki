@@ -15,3 +15,11 @@ Garantir que os cálculos de orçamento arquitetônico sejam realizados corretam
 
 - Acesse "Testes Manuais" para ver os cenários testados
 - Acesse "Evidências" para visualizar os resultados dos testes
+
+## Tecnologias utilizadas
+
+- Node.js
+- Express
+- Postman
+- Swagger
+- GitHub Wiki
